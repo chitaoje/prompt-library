@@ -1,0 +1,9 @@
+I want to build: [describe your feature in one or two sentences].
+
+Before writing any code, produce a plan with:
+1. The steps, in order, each small enough to verify on its own.
+2. Explicit SUCCESS CRITERIA - a numbered list of statements that must be true when this is done. Write them so someone else could check each one without asking me.
+3. What is explicitly OUT of scope.
+4. The riskiest assumption in the plan, and how we would find out early if it is wrong.
+
+Do not start coding. Show me the plan and wait for my go-ahead.
